@@ -1,0 +1,910 @@
+[
+  {
+    "id": "plc",
+    "abbr": "PLC",
+    "category": "plc-basics",
+    "ar": {
+      "term": "المتحكم المنطقي القابل للبرمجة PLC",
+      "definition": "حاسوب صناعي مصمم للتحكم بالآلات والعمليات: يقرأ الحساسات والمفاتيح، ينفذ برنامج التحكم، ويشغّل المحركات والصمامات بشكل متكرر وموثوق."
+    },
+    "en": {
+      "term": "Programmable logic controller (PLC)",
+      "definition": "An industrial computer built to control machines and processes: it reads sensors and switches, runs the control program, and drives motors and valves, repeatedly and reliably."
+    },
+    "related": [
+      "structured-text",
+      "pid-controller",
+      "scada"
+    ]
+  },
+  {
+    "id": "iec-61131-3",
+    "abbr": "IEC 61131-3",
+    "category": "plc-basics",
+    "ar": {
+      "term": "معيار IEC 61131-3",
+      "definition": "المعيار الدولي الذي وحّد برمجة المتحكمات المنطقية: يعرّف خمس لغات، وأنواع البيانات، ووحدات تنظيم البرنامج، والكتل الوظيفية القياسية."
+    },
+    "en": {
+      "term": "IEC 61131-3",
+      "definition": "The international standard that unified PLC programming: five languages, the data types, the program organization units and the standard function blocks."
+    },
+    "related": [
+      "structured-text",
+      "ladder-logic",
+      "pou"
+    ]
+  },
+  {
+    "id": "scan-cycle",
+    "abbr": null,
+    "category": "plc-basics",
+    "ar": {
+      "term": "دورة المسح",
+      "definition": "الدورة التي يكررها الـ PLC آلاف المرات في الدقيقة: قراءة المداخل، ثم تنفيذ البرنامج من أعلى لأسفل، ثم كتابة المخارج."
+    },
+    "en": {
+      "term": "Scan cycle",
+      "definition": "The loop a PLC repeats thousands of times a minute: read the inputs, run the program top to bottom, write the outputs."
+    },
+    "related": [
+      "process-image",
+      "watchdog-timer",
+      "plc"
+    ]
+  },
+  {
+    "id": "process-image",
+    "abbr": null,
+    "category": "plc-basics",
+    "ar": {
+      "term": "صورة المداخل والمخارج",
+      "definition": "نسخة في ذاكرة المتحكم من حالة كل المداخل والمخارج، تُحدَّث مرة واحدة في بداية ونهاية كل دورة مسح."
+    },
+    "en": {
+      "term": "Process image",
+      "definition": "A copy in controller memory of every input and output, refreshed once at the start and once at the end of each scan."
+    },
+    "related": [
+      "scan-cycle",
+      "plc"
+    ]
+  },
+  {
+    "id": "watchdog-timer",
+    "abbr": null,
+    "category": "plc-basics",
+    "ar": {
+      "term": "المؤقت الحارس Watchdog",
+      "definition": "مؤقت في نظام تشغيل المتحكم يوقف المعالجة ويعلن خطأ إذا تجاوزت دورة مسح واحدة الزمن المسموح."
+    },
+    "en": {
+      "term": "Watchdog timer",
+      "definition": "A timer in the controller firmware that stops execution and raises a fault if one scan takes longer than allowed."
+    },
+    "related": [
+      "scan-cycle",
+      "plc-task"
+    ]
+  },
+  {
+    "id": "plc-task",
+    "abbr": null,
+    "category": "plc-basics",
+    "ar": {
+      "term": "المهمة Task",
+      "definition": "وحدة الجدولة في المتحكم: تحدد أي البرامج تُنفّذ، وكل كم من الوقت، وبأي أولوية."
+    },
+    "en": {
+      "term": "Task",
+      "definition": "The scheduling unit in a controller: which programs run, how often, and at what priority."
+    },
+    "related": [
+      "scan-cycle",
+      "watchdog-timer",
+      "program-pou"
+    ]
+  },
+  {
+    "id": "pou",
+    "abbr": "POU",
+    "category": "plc-basics",
+    "ar": {
+      "term": "وحدة تنظيم البرنامج POU",
+      "definition": "الوحدة التي يُكتب داخلها كل كود في PLC. المعيار يعرّف ثلاثة أنواع: PROGRAM و FUNCTION و FUNCTION_BLOCK."
+    },
+    "en": {
+      "term": "Program organization unit (POU)",
+      "definition": "The unit every piece of PLC code lives in. The standard defines three: PROGRAM, FUNCTION and FUNCTION_BLOCK."
+    },
+    "related": [
+      "function-block",
+      "program-pou",
+      "iec-61131-3"
+    ]
+  },
+  {
+    "id": "function-block",
+    "abbr": "FB",
+    "category": "plc-basics",
+    "ar": {
+      "term": "الكتلة الوظيفية FUNCTION_BLOCK",
+      "definition": "وحدة برمجية لها مداخل ومخارج وذاكرة داخلية تبقى بين الدورات، وتُستخدم بإنشاء نسخة (Instance) منها."
+    },
+    "en": {
+      "term": "Function block (FB)",
+      "definition": "A unit with inputs, outputs and internal memory that persists between scans, used by declaring an instance of it."
+    },
+    "related": [
+      "pou",
+      "function-iec",
+      "ton-timer"
+    ]
+  },
+  {
+    "id": "function-iec",
+    "abbr": "FUN",
+    "category": "plc-basics",
+    "ar": {
+      "term": "الدالة FUNCTION",
+      "definition": "وحدة برمجية تأخذ مداخل وتعيد قيمة واحدة بلا أي ذاكرة: نفس المدخلات تعطي دائماً نفس المخرج."
+    },
+    "en": {
+      "term": "Function (FUN)",
+      "definition": "A unit that takes inputs and returns one value with no memory at all: the same inputs always give the same result."
+    },
+    "related": [
+      "function-block",
+      "pou"
+    ]
+  },
+  {
+    "id": "program-pou",
+    "abbr": null,
+    "category": "plc-basics",
+    "ar": {
+      "term": "البرنامج PROGRAM",
+      "definition": "أعلى وحدات تنظيم البرنامج: يُربط بمهمة فيُنفّذ دورياً، ويحتفظ بمتغيراته بين الدورات."
+    },
+    "en": {
+      "term": "PROGRAM",
+      "definition": "The top program organization unit: bound to a task, executed cyclically, and keeping its variables between scans."
+    },
+    "related": [
+      "pou",
+      "plc-task"
+    ]
+  },
+  {
+    "id": "codesys",
+    "abbr": null,
+    "category": "plc-basics",
+    "ar": {
+      "term": "CODESYS",
+      "definition": "بيئة تطوير مستقلة عن الشركات تنفّذ معيار IEC 61131-3، وتُستخدم كأساس لبرمجيات كثير من المصنّعين مثل Beckhoff و WAGO و Schneider."
+    },
+    "en": {
+      "term": "CODESYS",
+      "definition": "A vendor-independent IEC 61131-3 development environment, used as the base for many manufacturers including Beckhoff, WAGO and Schneider."
+    },
+    "related": [
+      "structured-text",
+      "iec-61131-3",
+      "scl-siemens"
+    ]
+  },
+  {
+    "id": "structured-text",
+    "abbr": "ST",
+    "category": "structured-text",
+    "ar": {
+      "term": "لغة Structured Text (ST)",
+      "definition": "لغة برمجة نصية ضمن معيار IEC 61131-3 تشبه Pascal، تُستخدم لكتابة منطق PLC المعقد والحسابات وآلات الحالة."
+    },
+    "en": {
+      "term": "Structured Text (ST)",
+      "definition": "A textual programming language in IEC 61131-3 resembling Pascal, used for complex PLC logic, calculations and state machines."
+    },
+    "related": [
+      "plc",
+      "pid-controller"
+    ]
+  },
+  {
+    "id": "ladder-logic",
+    "abbr": "LD",
+    "category": "structured-text",
+    "ar": {
+      "term": "مخطط السلّم Ladder",
+      "definition": "لغة برمجة رسومية تحاكي دوائر المرحّلات: قضبان رأسية وتماسات ووشائع، وهي أكثر لغات PLC انتشاراً في الصيانة."
+    },
+    "en": {
+      "term": "Ladder logic (LD)",
+      "definition": "A graphical PLC language drawn like relay circuits: rails, contacts and coils. The most widely used language in maintenance."
+    },
+    "related": [
+      "structured-text",
+      "iec-61131-3",
+      "seal-in"
+    ]
+  },
+  {
+    "id": "case-statement",
+    "abbr": "CASE",
+    "category": "structured-text",
+    "ar": {
+      "term": "تعليمة CASE",
+      "definition": "تعليمة اختيار تنفّذ فرعاً واحداً حسب قيمة عدد صحيح أو قيمة معدودة، وهي الأساس الذي تُبنى عليه آلات الحالات في ST."
+    },
+    "en": {
+      "term": "CASE statement",
+      "definition": "A selection statement that runs one branch depending on an integer or enumerated value. It is what state machines in ST are built from."
+    },
+    "related": [
+      "state-machine",
+      "if-statement"
+    ]
+  },
+  {
+    "id": "if-statement",
+    "abbr": "IF",
+    "category": "structured-text",
+    "ar": {
+      "term": "تعليمة IF",
+      "definition": "تعليمة الشرط في ST: IF ... THEN ... ELSIF ... ELSE ... END_IF، وهي أكثر التعليمات استخداماً."
+    },
+    "en": {
+      "term": "IF statement",
+      "definition": "The conditional in ST: IF ... THEN ... ELSIF ... ELSE ... END_IF. The most used statement in the language."
+    },
+    "related": [
+      "case-statement",
+      "boolean-expression"
+    ]
+  },
+  {
+    "id": "boolean-expression",
+    "abbr": null,
+    "category": "structured-text",
+    "ar": {
+      "term": "التعبير المنطقي",
+      "definition": "تعبير نتيجته TRUE أو FALSE، يُبنى من المقارنات والمعاملات AND و OR و XOR و NOT."
+    },
+    "en": {
+      "term": "Boolean expression",
+      "definition": "An expression whose result is TRUE or FALSE, built from comparisons and the operators AND, OR, XOR and NOT."
+    },
+    "related": [
+      "if-statement",
+      "operator-precedence"
+    ]
+  },
+  {
+    "id": "operator-precedence",
+    "abbr": null,
+    "category": "structured-text",
+    "ar": {
+      "term": "أولوية المعاملات",
+      "definition": "الترتيب الذي يُقيَّم به التعبير: الأقواس، ثم النفي، ثم الضرب والقسمة، ثم الجمع والطرح، ثم المقارنات، ثم AND و XOR و OR."
+    },
+    "en": {
+      "term": "Operator precedence",
+      "definition": "The order an expression is evaluated in: brackets, then negation, then multiply and divide, then add and subtract, then comparisons, then AND, XOR and OR."
+    },
+    "related": [
+      "boolean-expression",
+      "integer-division"
+    ]
+  },
+  {
+    "id": "integer-division",
+    "abbr": null,
+    "category": "structured-text",
+    "ar": {
+      "term": "القسمة الصحيحة",
+      "definition": "قسمة عددين صحيحين في ST تعطي عدداً صحيحاً ويُهمَل الكسر، وهي سبب شائع لنتيجة صفرية غير متوقعة."
+    },
+    "en": {
+      "term": "Integer division",
+      "definition": "Dividing two integers in ST gives an integer and the fraction is dropped, which is a common cause of an unexpected zero."
+    },
+    "related": [
+      "type-conversion",
+      "operator-precedence"
+    ]
+  },
+  {
+    "id": "type-conversion",
+    "abbr": null,
+    "category": "structured-text",
+    "ar": {
+      "term": "التحويل بين الأنواع",
+      "definition": "دوال صريحة تنقل قيمة من نوع إلى آخر، مثل INT_TO_REAL و REAL_TO_INT و TRUNC و TIME_TO_DINT."
+    },
+    "en": {
+      "term": "Type conversion",
+      "definition": "Explicit functions that move a value between types, such as INT_TO_REAL, REAL_TO_INT, TRUNC and TIME_TO_DINT."
+    },
+    "related": [
+      "integer-division",
+      "analog-scaling",
+      "data-type"
+    ]
+  },
+  {
+    "id": "data-type",
+    "abbr": null,
+    "category": "structured-text",
+    "ar": {
+      "term": "نوع البيانات",
+      "definition": "تصنيف المتغير الذي يحدد حجمه في الذاكرة ومدى قيمه والعمليات المسموحة عليه: BOOL و INT و DINT و REAL و TIME وغيرها."
+    },
+    "en": {
+      "term": "Data type",
+      "definition": "The classification that fixes a variable size, value range and permitted operations: BOOL, INT, DINT, REAL, TIME and the rest."
+    },
+    "related": [
+      "type-conversion",
+      "retain-variable"
+    ]
+  },
+  {
+    "id": "retain-variable",
+    "abbr": "RETAIN",
+    "category": "structured-text",
+    "ar": {
+      "term": "المتغير المحفوظ RETAIN",
+      "definition": "متغير يُخزَّن في ذاكرة محفوظة فيحتفظ بقيمته بعد انقطاع الكهرباء وإعادة تشغيل المتحكم."
+    },
+    "en": {
+      "term": "Retained variable (RETAIN)",
+      "definition": "A variable held in retentive memory, so it keeps its value through a power cut and restart."
+    },
+    "related": [
+      "data-type",
+      "program-pou"
+    ]
+  },
+  {
+    "id": "scl-siemens",
+    "abbr": "SCL",
+    "category": "structured-text",
+    "ar": {
+      "term": "لغة SCL في Siemens",
+      "definition": "اسم Siemens للغة Structured Text في TIA Portal و STEP 7، وهي متوافقة مع IEC 61131-3 مع اصطلاحات خاصة."
+    },
+    "en": {
+      "term": "Siemens SCL",
+      "definition": "The Siemens name for Structured Text in TIA Portal and STEP 7: IEC 61131-3 compatible with its own conventions."
+    },
+    "related": [
+      "structured-text",
+      "iec-61131-3"
+    ]
+  },
+  {
+    "id": "seal-in",
+    "abbr": null,
+    "category": "control-logic",
+    "ar": {
+      "term": "الإمساك الذاتي Seal-in",
+      "definition": "نمط يجعل المخرج يُبقي نفسه شغّالاً بعد ضغطة زر لحظية، بإدخال المخرج نفسه في شرط تشغيله."
+    },
+    "en": {
+      "term": "Seal-in (latch)",
+      "definition": "A pattern that keeps an output running after a momentary button press, by feeding the output back into its own start condition."
+    },
+    "related": [
+      "interlock",
+      "ladder-logic",
+      "sr-flip-flop"
+    ]
+  },
+  {
+    "id": "interlock",
+    "abbr": null,
+    "category": "control-logic",
+    "ar": {
+      "term": "التشابك Interlock",
+      "definition": "شرط يمنع تشغيل معدة أو يوقفها لحماية العملية أو الناس، ويعمل سواء أراد المشغّل ذلك أو لا."
+    },
+    "en": {
+      "term": "Interlock",
+      "definition": "A condition that prevents a device from starting, or stops it, to protect the process or people, whatever the operator wants."
+    },
+    "related": [
+      "seal-in",
+      "permissive"
+    ]
+  },
+  {
+    "id": "permissive",
+    "abbr": null,
+    "category": "control-logic",
+    "ar": {
+      "term": "شرط السماح Permissive",
+      "definition": "شرط يجب أن يتحقق قبل السماح ببدء تشغيل معدة، لكنه لا يوقفها بعد أن تعمل."
+    },
+    "en": {
+      "term": "Permissive",
+      "definition": "A condition that must be true before a device is allowed to start, but which does not stop it once it is running."
+    },
+    "related": [
+      "interlock",
+      "seal-in"
+    ]
+  },
+  {
+    "id": "ton-timer",
+    "abbr": "TON",
+    "category": "control-logic",
+    "ar": {
+      "term": "مؤقت التأخير في التشغيل TON",
+      "definition": "كتلة وظيفية قياسية يصبح مخرجها Q صحيحاً بعد بقاء المدخل IN صحيحاً مدة PT متواصلة، ويُصفّر فوراً عند انقطاع IN."
+    },
+    "en": {
+      "term": "On-delay timer (TON)",
+      "definition": "A standard function block whose output Q becomes true after IN has stayed true for PT without interruption, and resets as soon as IN drops."
+    },
+    "related": [
+      "tof-timer",
+      "function-block",
+      "alarm-deadband"
+    ]
+  },
+  {
+    "id": "tof-timer",
+    "abbr": "TOF",
+    "category": "control-logic",
+    "ar": {
+      "term": "مؤقت التأخير في الإطفاء TOF",
+      "definition": "كتلة يبقى مخرجها Q صحيحاً مدة PT بعد أن يصبح المدخل IN خاطئاً، ثم ينطفئ."
+    },
+    "en": {
+      "term": "Off-delay timer (TOF)",
+      "definition": "A block whose output Q stays true for PT after IN goes false, then drops."
+    },
+    "related": [
+      "ton-timer",
+      "function-block"
+    ]
+  },
+  {
+    "id": "rising-edge",
+    "abbr": "R_TRIG",
+    "category": "control-logic",
+    "ar": {
+      "term": "كشف الحافة الصاعدة R_TRIG",
+      "definition": "كتلة يعطي مخرجها Q نبضة بطول دورة مسح واحدة في اللحظة التي يتحول فيها المدخل CLK من خاطئ إلى صحيح."
+    },
+    "en": {
+      "term": "Rising edge detection (R_TRIG)",
+      "definition": "A block whose output Q gives a one-scan pulse at the moment input CLK goes from false to true."
+    },
+    "related": [
+      "function-block",
+      "scan-cycle",
+      "one-shot"
+    ]
+  },
+  {
+    "id": "one-shot",
+    "abbr": null,
+    "category": "control-logic",
+    "ar": {
+      "term": "النبضة الواحدة One-shot",
+      "definition": "منطق ينفّذ إجراءً مرة واحدة عند وقوع حدث، لا في كل دورة مسح يبقى فيها الشرط قائماً."
+    },
+    "en": {
+      "term": "One-shot",
+      "definition": "Logic that performs an action once when an event happens, instead of every scan the condition stays true."
+    },
+    "related": [
+      "rising-edge",
+      "scan-cycle"
+    ]
+  },
+  {
+    "id": "sr-flip-flop",
+    "abbr": "SR / RS",
+    "category": "control-logic",
+    "ar": {
+      "term": "القلابات SR و RS",
+      "definition": "كتلتان قياسيتان تحفظان حالة منطقية: SR يغلب فيها الضبط Set، و RS يغلب فيها التصفير Reset."
+    },
+    "en": {
+      "term": "SR and RS flip-flops",
+      "definition": "Two standard blocks that hold a boolean state: SR is set-dominant, RS is reset-dominant."
+    },
+    "related": [
+      "seal-in",
+      "function-block"
+    ]
+  },
+  {
+    "id": "state-machine",
+    "abbr": null,
+    "category": "control-logic",
+    "ar": {
+      "term": "آلة الحالات State machine",
+      "definition": "نمط برمجي تكون فيه العملية في حالة واحدة معروفة في كل لحظة، وتنتقل بين الحالات بشروط محددة."
+    },
+    "en": {
+      "term": "State machine",
+      "definition": "A pattern where the process is in exactly one known state at a time and moves between states on defined conditions."
+    },
+    "related": [
+      "case-statement",
+      "ton-timer",
+      "step-timeout"
+    ]
+  },
+  {
+    "id": "step-timeout",
+    "abbr": null,
+    "category": "control-logic",
+    "ar": {
+      "term": "مهلة الخطوة Step timeout",
+      "definition": "مؤقت يراقب كل خطوة في تسلسل، فإن لم تكتمل الخطوة في زمنها المتوقع أعلن عطلاً بدل الانتظار إلى الأبد."
+    },
+    "en": {
+      "term": "Step timeout",
+      "definition": "A timer watching each step of a sequence: if the step does not finish in its expected time, raise a fault instead of waiting forever."
+    },
+    "related": [
+      "state-machine",
+      "ton-timer"
+    ]
+  },
+  {
+    "id": "pid-controller",
+    "abbr": "PID",
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "متحكم PID",
+      "definition": "خوارزمية تحكم تحسب الخرج من الفرق بين القيمة المطلوبة (SP) والقيمة المقاسة (PV)، بثلاثة أجزاء: تناسبي وتكاملي وتفاضلي."
+    },
+    "en": {
+      "term": "PID controller",
+      "definition": "A control algorithm that computes its output from the difference between the setpoint (SP) and the measured value (PV), in three parts: proportional, integral and derivative."
+    },
+    "related": [
+      "plc",
+      "4-20ma"
+    ]
+  },
+  {
+    "id": "4-20ma",
+    "abbr": "4-20 mA",
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "إشارة 4-20mA",
+      "definition": "الإشارة التناظرية الأكثر استخداماً في القياس الصناعي: 4mA تمثل بداية المدى و 20mA نهايته، والتيار لا يتأثر بطول الكابل كما يتأثر الجهد."
+    },
+    "en": {
+      "term": "4-20 mA signal",
+      "definition": "The most widely used analogue signal in industrial measurement: 4 mA is the bottom of the range and 20 mA the top, and current, unlike voltage, is not affected by cable length."
+    },
+    "related": [
+      "hart",
+      "intrinsic-safety-ex-i",
+      "plc"
+    ]
+  },
+  {
+    "id": "hart",
+    "abbr": "HART",
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "بروتوكول HART",
+      "definition": "بروتوكول رقمي يُرسَل فوق إشارة 4-20mA نفسها، فيسمح بقراءة إعدادات المرسل وضبطها وتشخيصه دون قطع القياس التناظري."
+    },
+    "en": {
+      "term": "HART protocol",
+      "definition": "A digital protocol carried on top of the 4-20 mA signal itself, allowing transmitter configuration, reading and diagnostics without interrupting the analogue measurement."
+    },
+    "related": [
+      "4-20ma",
+      "modbus"
+    ]
+  },
+  {
+    "id": "analog-scaling",
+    "abbr": null,
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "تحجيم الإشارة التناظرية",
+      "definition": "تحويل العدد الخام القادم من بطاقة المداخل إلى وحدة هندسية يفهمها المشغّل، مثل الأمتار أو البار أو الدرجات."
+    },
+    "en": {
+      "term": "Analogue scaling",
+      "definition": "Turning the raw count from an input card into an engineering unit an operator understands: metres, bar or degrees."
+    },
+    "related": [
+      "4-20ma",
+      "type-conversion",
+      "namur-ne43"
+    ]
+  },
+  {
+    "id": "namur-ne43",
+    "abbr": "NE43",
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "معيار NAMUR NE43",
+      "definition": "توصية تحدد نطاقات تيار خارج 4-20 مللي أمبير تُستخدم للدلالة على عطل الحساس بدل أن تُقرأ كقياس صحيح."
+    },
+    "en": {
+      "term": "NAMUR NE43",
+      "definition": "A recommendation defining current bands outside 4-20 mA that signal a sensor fault rather than a valid measurement."
+    },
+    "related": [
+      "4-20ma",
+      "analog-scaling"
+    ]
+  },
+  {
+    "id": "alarm-deadband",
+    "abbr": null,
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "نطاق ميت للإنذار Deadband",
+      "definition": "فرق بين حد ظهور الإنذار وحد اختفائه، يمنع تذبذب الإنذار عندما تتأرجح القيمة حول الحد."
+    },
+    "en": {
+      "term": "Alarm deadband",
+      "definition": "A gap between the value that raises an alarm and the value that clears it, so the alarm does not chatter around the trip point."
+    },
+    "related": [
+      "ton-timer",
+      "isa-18-2"
+    ]
+  },
+  {
+    "id": "isa-18-2",
+    "abbr": "ISA-18.2",
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "معيار الإنذارات ISA-18.2",
+      "definition": "معيار إدارة الإنذارات في الصناعات المعالجة: يحدد دورة حياة الإنذار من التصميم إلى المراجعة، ومعدلات الإنذار المقبولة."
+    },
+    "en": {
+      "term": "ISA-18.2",
+      "definition": "The alarm management standard for process industries: the alarm lifecycle from design to review, and the alarm rates considered acceptable."
+    },
+    "related": [
+      "alarm-deadband",
+      "ton-timer"
+    ]
+  },
+  {
+    "id": "anti-windup",
+    "abbr": null,
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "منع تراكم التكامل Anti-windup",
+      "definition": "معالجة تمنع الحد التكاملي في متحكم PID من التراكم بلا حدود عندما يكون المخرج مشبعاً عند حده الأعلى أو الأدنى."
+    },
+    "en": {
+      "term": "Anti-windup",
+      "definition": "Handling that stops the integral term of a PID from growing without limit while the output is saturated at its high or low clamp."
+    },
+    "related": [
+      "pid-controller",
+      "state-machine"
+    ]
+  },
+  {
+    "id": "atex",
+    "abbr": "ATEX",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "ATEX",
+      "definition": "توجيه أوروبي يحدد متطلبات المعدات المستخدمة في الأجواء القابلة للانفجار، واسمه مأخوذ من الفرنسية ATmosphères EXplosibles."
+    },
+    "en": {
+      "term": "ATEX",
+      "definition": "The European directive setting requirements for equipment used in explosive atmospheres; the name comes from the French ATmosphères EXplosibles."
+    },
+    "related": [
+      "iecex",
+      "epl",
+      "hazardous-area-zones"
+    ]
+  },
+  {
+    "id": "iecex",
+    "abbr": "IECEx",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "IECEx",
+      "definition": "نظام الشهادات الدولي للمعدات في الأجواء القابلة للانفجار، تديره اللجنة الكهروتقنية الدولية IEC ويعتمد على سلسلة المعايير IEC 60079."
+    },
+    "en": {
+      "term": "IECEx",
+      "definition": "The international certification scheme for equipment in explosive atmospheres, run by the IEC and based on the IEC 60079 series of standards."
+    },
+    "related": [
+      "atex",
+      "epl",
+      "gas-groups"
+    ]
+  },
+  {
+    "id": "epl",
+    "abbr": "EPL",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "مستوى حماية المعدات EPL",
+      "definition": "مستوى حماية المعدات (Equipment Protection Level) يحدد مدى أمان الجهاز كمصدر اشتعال، ويرتبط مباشرة بالزونة المسموح له بالعمل فيها."
+    },
+    "en": {
+      "term": "Equipment Protection Level (EPL)",
+      "definition": "The equipment protection level states how safe a device is as an ignition source, and maps directly to the zones where it may be used."
+    },
+    "related": [
+      "hazardous-area-zones",
+      "intrinsic-safety-ex-i",
+      "flameproof-ex-d"
+    ]
+  },
+  {
+    "id": "hazardous-area-zones",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "تصنيف المناطق الخطرة (Zone 0 و 1 و 2)",
+      "definition": "تقسيم الموقع حسب احتمال وجود جو قابل للانفجار: Zone 0 دائماً أو لفترات طويلة، Zone 1 محتمل أثناء التشغيل العادي، و Zone 2 نادر ولفترة قصيرة."
+    },
+    "en": {
+      "term": "Hazardous-area zones (Zone 0, 1, 2)",
+      "definition": "Dividing a site by the likelihood of an explosive atmosphere: Zone 0 continuously or for long periods, Zone 1 likely in normal operation, Zone 2 rarely and briefly."
+    },
+    "related": [
+      "epl",
+      "atex",
+      "gas-groups"
+    ]
+  },
+  {
+    "id": "temperature-class",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "صنف الحرارة (T1 إلى T6)",
+      "definition": "أعلى حرارة يمكن أن يصلها سطح الجهاز، ويجب أن تكون أقل من حرارة الاشتعال الذاتي للغاز الموجود في الموقع."
+    },
+    "en": {
+      "term": "Temperature class (T1 to T6)",
+      "definition": "The highest temperature a device’s surface can reach; it must stay below the auto-ignition temperature of the gas on site."
+    },
+    "related": [
+      "gas-groups",
+      "iecex"
+    ]
+  },
+  {
+    "id": "gas-groups",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "مجموعات الغاز (IIA و IIB و IIC)",
+      "definition": "تصنيف الغازات حسب سهولة اشتعالها وانتقال اللهب: IIA الأقل خطورة مثل البروبان، IIB مثل الإيثيلين، و IIC الأشد مثل الهيدروجين والأسيتيلين."
+    },
+    "en": {
+      "term": "Gas groups (IIA, IIB, IIC)",
+      "definition": "Gases classified by how easily they ignite and pass a flame: IIA least severe (propane), IIB (ethylene), IIC most severe (hydrogen, acetylene)."
+    },
+    "related": [
+      "temperature-class",
+      "flameproof-ex-d"
+    ]
+  },
+  {
+    "id": "flameproof-ex-d",
+    "abbr": "Ex d",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "الحماية المقاومة للهب Ex d",
+      "definition": "طريقة حماية يُسمح فيها بحدوث الانفجار داخل غلاف الجهاز، لكن الغلاف يتحمله ويبرّد اللهب الخارج عبر فجواته فلا يشعل الجو المحيط."
+    },
+    "en": {
+      "term": "Flameproof protection (Ex d)",
+      "definition": "A protection concept that lets an explosion happen inside the enclosure, which withstands it and cools the escaping flame through its gaps so the surrounding atmosphere does not ignite."
+    },
+    "related": [
+      "gas-groups",
+      "intrinsic-safety-ex-i",
+      "epl"
+    ]
+  },
+  {
+    "id": "intrinsic-safety-ex-i",
+    "abbr": "Ex i",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "الأمان الذاتي Ex i",
+      "definition": "طريقة حماية تحدّ من الطاقة الكهربائية في الدائرة بحيث لا تكفي لإحداث شرارة أو حرارة تشعل الجو، حتى عند حدوث عطل."
+    },
+    "en": {
+      "term": "Intrinsic safety (Ex i)",
+      "definition": "A protection concept that limits the electrical energy in a circuit so it cannot produce an igniting spark or heat, even under fault conditions."
+    },
+    "related": [
+      "4-20ma",
+      "epl",
+      "flameproof-ex-d"
+    ]
+  },
+  {
+    "id": "modbus",
+    "abbr": "Modbus",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "بروتوكول Modbus",
+      "definition": "بروتوكول اتصال صناعي بسيط ومفتوح منذ 1979: جهاز رئيسي يطلب، وأجهزة تابعة تجيب من سجلات مرقّمة. يعمل على RS485 (RTU) أو Ethernet (TCP)."
+    },
+    "en": {
+      "term": "Modbus protocol",
+      "definition": "A simple, open industrial protocol dating from 1979: a client asks, servers answer from numbered registers. It runs over RS485 (RTU) or Ethernet (TCP)."
+    },
+    "related": [
+      "mqtt",
+      "scada",
+      "hart"
+    ]
+  },
+  {
+    "id": "mqtt",
+    "abbr": "MQTT",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "بروتوكول MQTT",
+      "definition": "بروتوكول مراسلة خفيف يعتمد على النشر والاشتراك عبر وسيط (Broker)، مثالي لنقل بيانات الحساسات من مواقع بعيدة إلى الخادم."
+    },
+    "en": {
+      "term": "MQTT protocol",
+      "definition": "A lightweight publish/subscribe messaging protocol through a broker, ideal for carrying sensor data from remote sites to a server."
+    },
+    "related": [
+      "modbus",
+      "edge-computing"
+    ]
+  },
+  {
+    "id": "scada",
+    "abbr": "SCADA",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "نظام SCADA",
+      "definition": "نظام التحكم الإشرافي وجمع البيانات: يجمع القراءات من المتحكمات والحساسات الموزعة، ويعرضها للمشغّل، ويدير الإنذارات والأوامر والسجل التاريخي."
+    },
+    "en": {
+      "term": "SCADA",
+      "definition": "Supervisory control and data acquisition: collects readings from distributed controllers and sensors, presents them to operators, and manages alarms, commands and history."
+    },
+    "related": [
+      "plc",
+      "modbus",
+      "edge-computing"
+    ]
+  },
+  {
+    "id": "edge-computing",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "الحوسبة الطرفية (Edge computing)",
+      "definition": "معالجة البيانات قرب مصدرها داخل الموقع بدل إرسال كل شيء إلى الخادم: فلترة، حسابات، وقرارات محلية."
+    },
+    "en": {
+      "term": "Edge computing",
+      "definition": "Processing data close to where it is produced, on site, instead of sending everything to the server: filtering, calculations and local decisions."
+    },
+    "related": [
+      "mqtt",
+      "scada",
+      "modbus"
+    ]
+  }
+]

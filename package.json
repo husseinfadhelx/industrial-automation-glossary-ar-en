@@ -1,0 +1,14 @@
+{
+  "name": "industrial-automation-glossary-ar-en",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Industrial automation terms in Arabic and English, as JSON and CSV",
+  "license": "CC-BY-4.0",
+  "author": "Hussein Fadhel Al-Ali (https://husseinfadhel.com)",
+  "homepage": "https://husseinfadhel.com/en/glossary",
+  "repository": { "type": "git", "url": "git+https://github.com/husseinfadhelx/industrial-automation-glossary-ar-en.git" },
+  "type": "module",
+  "exports": "./glossary.json",
+  "engines": { "node": ">=20" },
+  "scripts": { "build": "node build.mjs", "test": "node --test" }
+}
