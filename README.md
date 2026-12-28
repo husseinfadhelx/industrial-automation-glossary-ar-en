@@ -1,10 +1,10 @@
 # Industrial automation glossary, Arabic and English
 
-52 terms used in PLC programming, instrumentation, hazardous areas and industrial networks. Each one has an Arabic name, an English name and a short definition in both languages, ready as [JSON](glossary.json) and [CSV](glossary.csv).
+91 terms used in PLC programming, instrumentation, hazardous areas and industrial networks. Each one has an Arabic name, an English name and a short definition in both languages, ready as [JSON](glossary.json) and [CSV](glossary.csv).
 
 <div dir="rtl">
 
-قاموس مصطلحات الأتمتة الصناعية بالعربي والإنكليزي: 52 مصطلحاً في برمجة PLC وأجهزة القياس والمناطق الخطرة والشبكات الصناعية، ولكل مصطلح تعريف قصير باللغتين. الملف `glossary.csv` يفتح مباشرة في Excel، والتعريف العربي في صفحة كل مصطلح وفي الملفات.
+قاموس مصطلحات الأتمتة الصناعية بالعربي والإنكليزي: 91 مصطلحاً في برمجة PLC وأجهزة القياس والمناطق الخطرة والشبكات الصناعية، ولكل مصطلح تعريف قصير باللغتين. الملف `glossary.csv` يفتح مباشرة في Excel، والتعريف العربي في صفحة كل مصطلح وفي الملفات.
 
 </div>
 

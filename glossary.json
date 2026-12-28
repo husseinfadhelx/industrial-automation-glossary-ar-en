@@ -1,5 +1,147 @@
 [
   {
+    "id": "atex",
+    "abbr": "ATEX",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "ATEX",
+      "definition": "توجيه أوروبي يحدد متطلبات المعدات المستخدمة في الأجواء القابلة للانفجار، واسمه مأخوذ من الفرنسية ATmosphères EXplosibles."
+    },
+    "en": {
+      "term": "ATEX",
+      "definition": "The European directive setting requirements for equipment used in explosive atmospheres; the name comes from the French ATmosphères EXplosibles."
+    },
+    "related": [
+      "iecex",
+      "epl",
+      "hazardous-area-zones"
+    ]
+  },
+  {
+    "id": "iecex",
+    "abbr": "IECEx",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "IECEx",
+      "definition": "نظام الشهادات الدولي للمعدات في الأجواء القابلة للانفجار، تديره اللجنة الكهروتقنية الدولية IEC ويعتمد على سلسلة المعايير IEC 60079."
+    },
+    "en": {
+      "term": "IECEx",
+      "definition": "The international certification scheme for equipment in explosive atmospheres, run by the IEC and based on the IEC 60079 series of standards."
+    },
+    "related": [
+      "atex",
+      "epl",
+      "gas-groups"
+    ]
+  },
+  {
+    "id": "epl",
+    "abbr": "EPL",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "مستوى حماية المعدات EPL",
+      "definition": "مستوى حماية المعدات (Equipment Protection Level) يحدد مدى أمان الجهاز كمصدر اشتعال، ويرتبط مباشرة بالزونة المسموح له بالعمل فيها."
+    },
+    "en": {
+      "term": "Equipment Protection Level (EPL)",
+      "definition": "The equipment protection level states how safe a device is as an ignition source, and maps directly to the zones where it may be used."
+    },
+    "related": [
+      "hazardous-area-zones",
+      "intrinsic-safety-ex-i",
+      "flameproof-ex-d"
+    ]
+  },
+  {
+    "id": "hazardous-area-zones",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "تصنيف المناطق الخطرة (Zone 0 و 1 و 2)",
+      "definition": "تقسيم الموقع حسب احتمال وجود جو قابل للانفجار: Zone 0 دائماً أو لفترات طويلة، Zone 1 محتمل أثناء التشغيل العادي، و Zone 2 نادر ولفترة قصيرة."
+    },
+    "en": {
+      "term": "Hazardous-area zones (Zone 0, 1, 2)",
+      "definition": "Dividing a site by the likelihood of an explosive atmosphere: Zone 0 continuously or for long periods, Zone 1 likely in normal operation, Zone 2 rarely and briefly."
+    },
+    "related": [
+      "epl",
+      "atex",
+      "gas-groups"
+    ]
+  },
+  {
+    "id": "temperature-class",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "صنف الحرارة (T1 إلى T6)",
+      "definition": "أعلى حرارة يمكن أن يصلها سطح الجهاز، ويجب أن تكون أقل من حرارة الاشتعال الذاتي للغاز الموجود في الموقع."
+    },
+    "en": {
+      "term": "Temperature class (T1 to T6)",
+      "definition": "The highest temperature a device’s surface can reach; it must stay below the auto-ignition temperature of the gas on site."
+    },
+    "related": [
+      "gas-groups",
+      "iecex"
+    ]
+  },
+  {
+    "id": "gas-groups",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "مجموعات الغاز (IIA و IIB و IIC)",
+      "definition": "تصنيف الغازات حسب سهولة اشتعالها وانتقال اللهب: IIA الأقل خطورة مثل البروبان، IIB مثل الإيثيلين، و IIC الأشد مثل الهيدروجين والأسيتيلين."
+    },
+    "en": {
+      "term": "Gas groups (IIA, IIB, IIC)",
+      "definition": "Gases classified by how easily they ignite and pass a flame: IIA least severe (propane), IIB (ethylene), IIC most severe (hydrogen, acetylene)."
+    },
+    "related": [
+      "temperature-class",
+      "flameproof-ex-d"
+    ]
+  },
+  {
+    "id": "flameproof-ex-d",
+    "abbr": "Ex d",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "الحماية المقاومة للهب Ex d",
+      "definition": "طريقة حماية يُسمح فيها بحدوث الانفجار داخل غلاف الجهاز، لكن الغلاف يتحمله ويبرّد اللهب الخارج عبر فجواته فلا يشعل الجو المحيط."
+    },
+    "en": {
+      "term": "Flameproof protection (Ex d)",
+      "definition": "A protection concept that lets an explosion happen inside the enclosure, which withstands it and cools the escaping flame through its gaps so the surrounding atmosphere does not ignite."
+    },
+    "related": [
+      "gas-groups",
+      "intrinsic-safety-ex-i",
+      "epl"
+    ]
+  },
+  {
+    "id": "intrinsic-safety-ex-i",
+    "abbr": "Ex i",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "الأمان الذاتي Ex i",
+      "definition": "طريقة حماية تحدّ من الطاقة الكهربائية في الدائرة بحيث لا تكفي لإحداث شرارة أو حرارة تشعل الجو، حتى عند حدوث عطل."
+    },
+    "en": {
+      "term": "Intrinsic safety (Ex i)",
+      "definition": "A protection concept that limits the electrical energy in a circuit so it cannot produce an igniting spark or heat, even under fault conditions."
+    },
+    "related": [
+      "4-20ma",
+      "epl",
+      "flameproof-ex-d"
+    ]
+  },
+  {
     "id": "plc",
     "abbr": "PLC",
     "category": "plc-basics",
@@ -15,6 +157,146 @@
       "structured-text",
       "pid-controller",
       "scada"
+    ]
+  },
+  {
+    "id": "structured-text",
+    "abbr": "ST",
+    "category": "structured-text",
+    "ar": {
+      "term": "لغة Structured Text (ST)",
+      "definition": "لغة برمجة نصية ضمن معيار IEC 61131-3 تشبه Pascal، تُستخدم لكتابة منطق PLC المعقد والحسابات وآلات الحالة."
+    },
+    "en": {
+      "term": "Structured Text (ST)",
+      "definition": "A textual programming language in IEC 61131-3 resembling Pascal, used for complex PLC logic, calculations and state machines."
+    },
+    "related": [
+      "plc",
+      "pid-controller"
+    ]
+  },
+  {
+    "id": "pid-controller",
+    "abbr": "PID",
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "متحكم PID",
+      "definition": "خوارزمية تحكم تحسب الخرج من الفرق بين القيمة المطلوبة (SP) والقيمة المقاسة (PV)، بثلاثة أجزاء: تناسبي وتكاملي وتفاضلي."
+    },
+    "en": {
+      "term": "PID controller",
+      "definition": "A control algorithm that computes its output from the difference between the setpoint (SP) and the measured value (PV), in three parts: proportional, integral and derivative."
+    },
+    "related": [
+      "plc",
+      "4-20ma"
+    ]
+  },
+  {
+    "id": "4-20ma",
+    "abbr": "4-20 mA",
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "إشارة 4-20mA",
+      "definition": "الإشارة التناظرية الأكثر استخداماً في القياس الصناعي: 4mA تمثل بداية المدى و 20mA نهايته، والتيار لا يتأثر بطول الكابل كما يتأثر الجهد."
+    },
+    "en": {
+      "term": "4-20 mA signal",
+      "definition": "The most widely used analogue signal in industrial measurement: 4 mA is the bottom of the range and 20 mA the top, and current, unlike voltage, is not affected by cable length."
+    },
+    "related": [
+      "hart",
+      "intrinsic-safety-ex-i",
+      "plc"
+    ]
+  },
+  {
+    "id": "hart",
+    "abbr": "HART",
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "بروتوكول HART",
+      "definition": "بروتوكول رقمي يُرسَل فوق إشارة 4-20mA نفسها، فيسمح بقراءة إعدادات المرسل وضبطها وتشخيصه دون قطع القياس التناظري."
+    },
+    "en": {
+      "term": "HART protocol",
+      "definition": "A digital protocol carried on top of the 4-20 mA signal itself, allowing transmitter configuration, reading and diagnostics without interrupting the analogue measurement."
+    },
+    "related": [
+      "4-20ma",
+      "modbus"
+    ]
+  },
+  {
+    "id": "modbus",
+    "abbr": "Modbus",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "بروتوكول Modbus",
+      "definition": "بروتوكول اتصال صناعي بسيط ومفتوح منذ 1979: جهاز رئيسي يطلب، وأجهزة تابعة تجيب من سجلات مرقّمة. يعمل على RS485 (RTU) أو Ethernet (TCP)."
+    },
+    "en": {
+      "term": "Modbus protocol",
+      "definition": "A simple, open industrial protocol dating from 1979: a client asks, servers answer from numbered registers. It runs over RS485 (RTU) or Ethernet (TCP)."
+    },
+    "related": [
+      "mqtt",
+      "scada",
+      "hart"
+    ]
+  },
+  {
+    "id": "mqtt",
+    "abbr": "MQTT",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "بروتوكول MQTT",
+      "definition": "بروتوكول مراسلة خفيف يعتمد على النشر والاشتراك عبر وسيط (Broker)، مثالي لنقل بيانات الحساسات من مواقع بعيدة إلى الخادم."
+    },
+    "en": {
+      "term": "MQTT protocol",
+      "definition": "A lightweight publish/subscribe messaging protocol through a broker, ideal for carrying sensor data from remote sites to a server."
+    },
+    "related": [
+      "modbus",
+      "edge-computing"
+    ]
+  },
+  {
+    "id": "scada",
+    "abbr": "SCADA",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "نظام SCADA",
+      "definition": "نظام التحكم الإشرافي وجمع البيانات: يجمع القراءات من المتحكمات والحساسات الموزعة، ويعرضها للمشغّل، ويدير الإنذارات والأوامر والسجل التاريخي."
+    },
+    "en": {
+      "term": "SCADA",
+      "definition": "Supervisory control and data acquisition: collects readings from distributed controllers and sensors, presents them to operators, and manages alarms, commands and history."
+    },
+    "related": [
+      "plc",
+      "modbus",
+      "edge-computing"
+    ]
+  },
+  {
+    "id": "edge-computing",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "الحوسبة الطرفية (Edge computing)",
+      "definition": "معالجة البيانات قرب مصدرها داخل الموقع بدل إرسال كل شيء إلى الخادم: فلترة، حسابات، وقرارات محلية."
+    },
+    "en": {
+      "term": "Edge computing",
+      "definition": "Processing data close to where it is produced, on site, instead of sending everything to the server: filtering, calculations and local decisions."
+    },
+    "related": [
+      "mqtt",
+      "scada",
+      "modbus"
     ]
   },
   {
@@ -36,8 +318,26 @@
     ]
   },
   {
+    "id": "ladder-logic",
+    "abbr": "LD",
+    "category": "structured-text",
+    "ar": {
+      "term": "مخطط السلّم Ladder",
+      "definition": "لغة برمجة رسومية تحاكي دوائر المرحّلات: قضبان رأسية وتماسات ووشائع، وهي أكثر لغات PLC انتشاراً في الصيانة."
+    },
+    "en": {
+      "term": "Ladder logic (LD)",
+      "definition": "A graphical PLC language drawn like relay circuits: rails, contacts and coils. The most widely used language in maintenance."
+    },
+    "related": [
+      "structured-text",
+      "iec-61131-3",
+      "seal-in"
+    ]
+  },
+  {
     "id": "scan-cycle",
-    "abbr": null,
+    "abbr": "Scan",
     "category": "plc-basics",
     "ar": {
       "term": "دورة المسح",
@@ -72,7 +372,7 @@
   },
   {
     "id": "watchdog-timer",
-    "abbr": null,
+    "abbr": "Watchdog",
     "category": "plc-basics",
     "ar": {
       "term": "المؤقت الحارس Watchdog",
@@ -173,213 +473,6 @@
     "related": [
       "pou",
       "plc-task"
-    ]
-  },
-  {
-    "id": "codesys",
-    "abbr": null,
-    "category": "plc-basics",
-    "ar": {
-      "term": "CODESYS",
-      "definition": "بيئة تطوير مستقلة عن الشركات تنفّذ معيار IEC 61131-3، وتُستخدم كأساس لبرمجيات كثير من المصنّعين مثل Beckhoff و WAGO و Schneider."
-    },
-    "en": {
-      "term": "CODESYS",
-      "definition": "A vendor-independent IEC 61131-3 development environment, used as the base for many manufacturers including Beckhoff, WAGO and Schneider."
-    },
-    "related": [
-      "structured-text",
-      "iec-61131-3",
-      "scl-siemens"
-    ]
-  },
-  {
-    "id": "structured-text",
-    "abbr": "ST",
-    "category": "structured-text",
-    "ar": {
-      "term": "لغة Structured Text (ST)",
-      "definition": "لغة برمجة نصية ضمن معيار IEC 61131-3 تشبه Pascal، تُستخدم لكتابة منطق PLC المعقد والحسابات وآلات الحالة."
-    },
-    "en": {
-      "term": "Structured Text (ST)",
-      "definition": "A textual programming language in IEC 61131-3 resembling Pascal, used for complex PLC logic, calculations and state machines."
-    },
-    "related": [
-      "plc",
-      "pid-controller"
-    ]
-  },
-  {
-    "id": "ladder-logic",
-    "abbr": "LD",
-    "category": "structured-text",
-    "ar": {
-      "term": "مخطط السلّم Ladder",
-      "definition": "لغة برمجة رسومية تحاكي دوائر المرحّلات: قضبان رأسية وتماسات ووشائع، وهي أكثر لغات PLC انتشاراً في الصيانة."
-    },
-    "en": {
-      "term": "Ladder logic (LD)",
-      "definition": "A graphical PLC language drawn like relay circuits: rails, contacts and coils. The most widely used language in maintenance."
-    },
-    "related": [
-      "structured-text",
-      "iec-61131-3",
-      "seal-in"
-    ]
-  },
-  {
-    "id": "case-statement",
-    "abbr": "CASE",
-    "category": "structured-text",
-    "ar": {
-      "term": "تعليمة CASE",
-      "definition": "تعليمة اختيار تنفّذ فرعاً واحداً حسب قيمة عدد صحيح أو قيمة معدودة، وهي الأساس الذي تُبنى عليه آلات الحالات في ST."
-    },
-    "en": {
-      "term": "CASE statement",
-      "definition": "A selection statement that runs one branch depending on an integer or enumerated value. It is what state machines in ST are built from."
-    },
-    "related": [
-      "state-machine",
-      "if-statement"
-    ]
-  },
-  {
-    "id": "if-statement",
-    "abbr": "IF",
-    "category": "structured-text",
-    "ar": {
-      "term": "تعليمة IF",
-      "definition": "تعليمة الشرط في ST: IF ... THEN ... ELSIF ... ELSE ... END_IF، وهي أكثر التعليمات استخداماً."
-    },
-    "en": {
-      "term": "IF statement",
-      "definition": "The conditional in ST: IF ... THEN ... ELSIF ... ELSE ... END_IF. The most used statement in the language."
-    },
-    "related": [
-      "case-statement",
-      "boolean-expression"
-    ]
-  },
-  {
-    "id": "boolean-expression",
-    "abbr": null,
-    "category": "structured-text",
-    "ar": {
-      "term": "التعبير المنطقي",
-      "definition": "تعبير نتيجته TRUE أو FALSE، يُبنى من المقارنات والمعاملات AND و OR و XOR و NOT."
-    },
-    "en": {
-      "term": "Boolean expression",
-      "definition": "An expression whose result is TRUE or FALSE, built from comparisons and the operators AND, OR, XOR and NOT."
-    },
-    "related": [
-      "if-statement",
-      "operator-precedence"
-    ]
-  },
-  {
-    "id": "operator-precedence",
-    "abbr": null,
-    "category": "structured-text",
-    "ar": {
-      "term": "أولوية المعاملات",
-      "definition": "الترتيب الذي يُقيَّم به التعبير: الأقواس، ثم النفي، ثم الضرب والقسمة، ثم الجمع والطرح، ثم المقارنات، ثم AND و XOR و OR."
-    },
-    "en": {
-      "term": "Operator precedence",
-      "definition": "The order an expression is evaluated in: brackets, then negation, then multiply and divide, then add and subtract, then comparisons, then AND, XOR and OR."
-    },
-    "related": [
-      "boolean-expression",
-      "integer-division"
-    ]
-  },
-  {
-    "id": "integer-division",
-    "abbr": null,
-    "category": "structured-text",
-    "ar": {
-      "term": "القسمة الصحيحة",
-      "definition": "قسمة عددين صحيحين في ST تعطي عدداً صحيحاً ويُهمَل الكسر، وهي سبب شائع لنتيجة صفرية غير متوقعة."
-    },
-    "en": {
-      "term": "Integer division",
-      "definition": "Dividing two integers in ST gives an integer and the fraction is dropped, which is a common cause of an unexpected zero."
-    },
-    "related": [
-      "type-conversion",
-      "operator-precedence"
-    ]
-  },
-  {
-    "id": "type-conversion",
-    "abbr": null,
-    "category": "structured-text",
-    "ar": {
-      "term": "التحويل بين الأنواع",
-      "definition": "دوال صريحة تنقل قيمة من نوع إلى آخر، مثل INT_TO_REAL و REAL_TO_INT و TRUNC و TIME_TO_DINT."
-    },
-    "en": {
-      "term": "Type conversion",
-      "definition": "Explicit functions that move a value between types, such as INT_TO_REAL, REAL_TO_INT, TRUNC and TIME_TO_DINT."
-    },
-    "related": [
-      "integer-division",
-      "analog-scaling",
-      "data-type"
-    ]
-  },
-  {
-    "id": "data-type",
-    "abbr": null,
-    "category": "structured-text",
-    "ar": {
-      "term": "نوع البيانات",
-      "definition": "تصنيف المتغير الذي يحدد حجمه في الذاكرة ومدى قيمه والعمليات المسموحة عليه: BOOL و INT و DINT و REAL و TIME وغيرها."
-    },
-    "en": {
-      "term": "Data type",
-      "definition": "The classification that fixes a variable size, value range and permitted operations: BOOL, INT, DINT, REAL, TIME and the rest."
-    },
-    "related": [
-      "type-conversion",
-      "retain-variable"
-    ]
-  },
-  {
-    "id": "retain-variable",
-    "abbr": "RETAIN",
-    "category": "structured-text",
-    "ar": {
-      "term": "المتغير المحفوظ RETAIN",
-      "definition": "متغير يُخزَّن في ذاكرة محفوظة فيحتفظ بقيمته بعد انقطاع الكهرباء وإعادة تشغيل المتحكم."
-    },
-    "en": {
-      "term": "Retained variable (RETAIN)",
-      "definition": "A variable held in retentive memory, so it keeps its value through a power cut and restart."
-    },
-    "related": [
-      "data-type",
-      "program-pou"
-    ]
-  },
-  {
-    "id": "scl-siemens",
-    "abbr": "SCL",
-    "category": "structured-text",
-    "ar": {
-      "term": "لغة SCL في Siemens",
-      "definition": "اسم Siemens للغة Structured Text في TIA Portal و STEP 7، وهي متوافقة مع IEC 61131-3 مع اصطلاحات خاصة."
-    },
-    "en": {
-      "term": "Siemens SCL",
-      "definition": "The Siemens name for Structured Text in TIA Portal and STEP 7: IEC 61131-3 compatible with its own conventions."
-    },
-    "related": [
-      "structured-text",
-      "iec-61131-3"
     ]
   },
   {
@@ -540,72 +633,140 @@
     ]
   },
   {
-    "id": "step-timeout",
-    "abbr": null,
-    "category": "control-logic",
+    "id": "case-statement",
+    "abbr": "CASE",
+    "category": "structured-text",
     "ar": {
-      "term": "مهلة الخطوة Step timeout",
-      "definition": "مؤقت يراقب كل خطوة في تسلسل، فإن لم تكتمل الخطوة في زمنها المتوقع أعلن عطلاً بدل الانتظار إلى الأبد."
+      "term": "تعليمة CASE",
+      "definition": "تعليمة اختيار تنفّذ فرعاً واحداً حسب قيمة عدد صحيح أو قيمة معدودة، وهي الأساس الذي تُبنى عليه آلات الحالات في ST."
     },
     "en": {
-      "term": "Step timeout",
-      "definition": "A timer watching each step of a sequence: if the step does not finish in its expected time, raise a fault instead of waiting forever."
+      "term": "CASE statement",
+      "definition": "A selection statement that runs one branch depending on an integer or enumerated value. It is what state machines in ST are built from."
     },
     "related": [
       "state-machine",
-      "ton-timer"
+      "if-statement"
     ]
   },
   {
-    "id": "pid-controller",
-    "abbr": "PID",
-    "category": "signals-and-alarms",
+    "id": "if-statement",
+    "abbr": "IF",
+    "category": "structured-text",
     "ar": {
-      "term": "متحكم PID",
-      "definition": "خوارزمية تحكم تحسب الخرج من الفرق بين القيمة المطلوبة (SP) والقيمة المقاسة (PV)، بثلاثة أجزاء: تناسبي وتكاملي وتفاضلي."
+      "term": "تعليمة IF",
+      "definition": "تعليمة الشرط في ST: IF ... THEN ... ELSIF ... ELSE ... END_IF، وهي أكثر التعليمات استخداماً."
     },
     "en": {
-      "term": "PID controller",
-      "definition": "A control algorithm that computes its output from the difference between the setpoint (SP) and the measured value (PV), in three parts: proportional, integral and derivative."
+      "term": "IF statement",
+      "definition": "The conditional in ST: IF ... THEN ... ELSIF ... ELSE ... END_IF. The most used statement in the language."
     },
     "related": [
-      "plc",
-      "4-20ma"
+      "case-statement",
+      "boolean-expression"
     ]
   },
   {
-    "id": "4-20ma",
-    "abbr": "4-20 mA",
-    "category": "signals-and-alarms",
+    "id": "boolean-expression",
+    "abbr": null,
+    "category": "structured-text",
     "ar": {
-      "term": "إشارة 4-20mA",
-      "definition": "الإشارة التناظرية الأكثر استخداماً في القياس الصناعي: 4mA تمثل بداية المدى و 20mA نهايته، والتيار لا يتأثر بطول الكابل كما يتأثر الجهد."
+      "term": "التعبير المنطقي",
+      "definition": "تعبير نتيجته TRUE أو FALSE، يُبنى من المقارنات والمعاملات AND و OR و XOR و NOT."
     },
     "en": {
-      "term": "4-20 mA signal",
-      "definition": "The most widely used analogue signal in industrial measurement: 4 mA is the bottom of the range and 20 mA the top, and current, unlike voltage, is not affected by cable length."
+      "term": "Boolean expression",
+      "definition": "An expression whose result is TRUE or FALSE, built from comparisons and the operators AND, OR, XOR and NOT."
     },
     "related": [
-      "hart",
-      "intrinsic-safety-ex-i",
-      "plc"
+      "if-statement",
+      "operator-precedence"
     ]
   },
   {
-    "id": "hart",
-    "abbr": "HART",
-    "category": "signals-and-alarms",
+    "id": "operator-precedence",
+    "abbr": null,
+    "category": "structured-text",
     "ar": {
-      "term": "بروتوكول HART",
-      "definition": "بروتوكول رقمي يُرسَل فوق إشارة 4-20mA نفسها، فيسمح بقراءة إعدادات المرسل وضبطها وتشخيصه دون قطع القياس التناظري."
+      "term": "أولوية المعاملات",
+      "definition": "الترتيب الذي يُقيَّم به التعبير: الأقواس، ثم النفي، ثم الضرب والقسمة، ثم الجمع والطرح، ثم المقارنات، ثم AND و XOR و OR."
     },
     "en": {
-      "term": "HART protocol",
-      "definition": "A digital protocol carried on top of the 4-20 mA signal itself, allowing transmitter configuration, reading and diagnostics without interrupting the analogue measurement."
+      "term": "Operator precedence",
+      "definition": "The order an expression is evaluated in: brackets, then negation, then multiply and divide, then add and subtract, then comparisons, then AND, XOR and OR."
     },
     "related": [
-      "4-20ma",
-      "modbus"
+      "boolean-expression",
+      "integer-division"
+    ]
+  },
+  {
+    "id": "integer-division",
+    "abbr": null,
+    "category": "structured-text",
+    "ar": {
+      "term": "القسمة الصحيحة",
+      "definition": "قسمة عددين صحيحين في ST تعطي عدداً صحيحاً ويُهمَل الكسر، وهي سبب شائع لنتيجة صفرية غير متوقعة."
+    },
+    "en": {
+      "term": "Integer division",
+      "definition": "Dividing two integers in ST gives an integer and the fraction is dropped, which is a common cause of an unexpected zero."
+    },
+    "related": [
+      "type-conversion",
+      "operator-precedence"
+    ]
+  },
+  {
+    "id": "type-conversion",
+    "abbr": null,
+    "category": "structured-text",
+    "ar": {
+      "term": "التحويل بين الأنواع",
+      "definition": "دوال صريحة تنقل قيمة من نوع إلى آخر، مثل INT_TO_REAL و REAL_TO_INT و TRUNC و TIME_TO_DINT."
+    },
+    "en": {
+      "term": "Type conversion",
+      "definition": "Explicit functions that move a value between types, such as INT_TO_REAL, REAL_TO_INT, TRUNC and TIME_TO_DINT."
+    },
+    "related": [
+      "integer-division",
+      "analog-scaling",
+      "data-type"
+    ]
+  },
+  {
+    "id": "data-type",
+    "abbr": null,
+    "category": "structured-text",
+    "ar": {
+      "term": "نوع البيانات",
+      "definition": "تصنيف المتغير الذي يحدد حجمه في الذاكرة ومدى قيمه والعمليات المسموحة عليه: BOOL و INT و DINT و REAL و TIME وغيرها."
+    },
+    "en": {
+      "term": "Data type",
+      "definition": "The classification that fixes a variable size, value range and permitted operations: BOOL, INT, DINT, REAL, TIME and the rest."
+    },
+    "related": [
+      "type-conversion",
+      "retain-variable"
+    ]
+  },
+  {
+    "id": "retain-variable",
+    "abbr": "RETAIN",
+    "category": "structured-text",
+    "ar": {
+      "term": "المتغير المحفوظ RETAIN",
+      "definition": "متغير يُخزَّن في ذاكرة محفوظة فيحتفظ بقيمته بعد انقطاع الكهرباء وإعادة تشغيل المتحكم."
+    },
+    "en": {
+      "term": "Retained variable (RETAIN)",
+      "definition": "A variable held in retentive memory, so it keeps its value through a power cut and restart."
+    },
+    "related": [
+      "data-type",
+      "program-pou"
     ]
   },
   {
@@ -621,7 +782,6 @@
       "definition": "Turning the raw count from an input card into an engineering unit an operator understands: metres, bar or degrees."
     },
     "related": [
-      "4-20ma",
       "type-conversion",
       "namur-ne43"
     ]
@@ -639,8 +799,24 @@
       "definition": "A recommendation defining current bands outside 4-20 mA that signal a sensor fault rather than a valid measurement."
     },
     "related": [
-      "4-20ma",
       "analog-scaling"
+    ]
+  },
+  {
+    "id": "step-timeout",
+    "abbr": null,
+    "category": "control-logic",
+    "ar": {
+      "term": "مهلة الخطوة Step timeout",
+      "definition": "مؤقت يراقب كل خطوة في تسلسل، فإن لم تكتمل الخطوة في زمنها المتوقع أعلن عطلاً بدل الانتظار إلى الأبد."
+    },
+    "en": {
+      "term": "Step timeout",
+      "definition": "A timer watching each step of a sequence: if the step does not finish in its expected time, raise a fault instead of waiting forever."
+    },
+    "related": [
+      "state-machine",
+      "ton-timer"
     ]
   },
   {
@@ -695,216 +871,725 @@
     ]
   },
   {
-    "id": "atex",
-    "abbr": "ATEX",
-    "category": "hazardous-areas",
+    "id": "scl-siemens",
+    "abbr": "SCL",
+    "category": "structured-text",
     "ar": {
-      "term": "ATEX",
-      "definition": "توجيه أوروبي يحدد متطلبات المعدات المستخدمة في الأجواء القابلة للانفجار، واسمه مأخوذ من الفرنسية ATmosphères EXplosibles."
+      "term": "لغة SCL في Siemens",
+      "definition": "اسم Siemens للغة Structured Text في TIA Portal و STEP 7، وهي متوافقة مع IEC 61131-3 مع اصطلاحات خاصة."
     },
     "en": {
-      "term": "ATEX",
-      "definition": "The European directive setting requirements for equipment used in explosive atmospheres; the name comes from the French ATmosphères EXplosibles."
+      "term": "Siemens SCL",
+      "definition": "The Siemens name for Structured Text in TIA Portal and STEP 7: IEC 61131-3 compatible with its own conventions."
     },
     "related": [
-      "iecex",
-      "epl",
-      "hazardous-area-zones"
+      "structured-text",
+      "iec-61131-3"
     ]
   },
   {
-    "id": "iecex",
-    "abbr": "IECEx",
-    "category": "hazardous-areas",
-    "ar": {
-      "term": "IECEx",
-      "definition": "نظام الشهادات الدولي للمعدات في الأجواء القابلة للانفجار، تديره اللجنة الكهروتقنية الدولية IEC ويعتمد على سلسلة المعايير IEC 60079."
-    },
-    "en": {
-      "term": "IECEx",
-      "definition": "The international certification scheme for equipment in explosive atmospheres, run by the IEC and based on the IEC 60079 series of standards."
-    },
-    "related": [
-      "atex",
-      "epl",
-      "gas-groups"
-    ]
-  },
-  {
-    "id": "epl",
-    "abbr": "EPL",
-    "category": "hazardous-areas",
-    "ar": {
-      "term": "مستوى حماية المعدات EPL",
-      "definition": "مستوى حماية المعدات (Equipment Protection Level) يحدد مدى أمان الجهاز كمصدر اشتعال، ويرتبط مباشرة بالزونة المسموح له بالعمل فيها."
-    },
-    "en": {
-      "term": "Equipment Protection Level (EPL)",
-      "definition": "The equipment protection level states how safe a device is as an ignition source, and maps directly to the zones where it may be used."
-    },
-    "related": [
-      "hazardous-area-zones",
-      "intrinsic-safety-ex-i",
-      "flameproof-ex-d"
-    ]
-  },
-  {
-    "id": "hazardous-area-zones",
+    "id": "codesys",
     "abbr": null,
-    "category": "hazardous-areas",
+    "category": "plc-basics",
     "ar": {
-      "term": "تصنيف المناطق الخطرة (Zone 0 و 1 و 2)",
-      "definition": "تقسيم الموقع حسب احتمال وجود جو قابل للانفجار: Zone 0 دائماً أو لفترات طويلة، Zone 1 محتمل أثناء التشغيل العادي، و Zone 2 نادر ولفترة قصيرة."
+      "term": "CODESYS",
+      "definition": "بيئة تطوير مستقلة عن الشركات تنفّذ معيار IEC 61131-3، وتُستخدم كأساس لبرمجيات كثير من المصنّعين مثل Beckhoff و WAGO و Schneider."
     },
     "en": {
-      "term": "Hazardous-area zones (Zone 0, 1, 2)",
-      "definition": "Dividing a site by the likelihood of an explosive atmosphere: Zone 0 continuously or for long periods, Zone 1 likely in normal operation, Zone 2 rarely and briefly."
+      "term": "CODESYS",
+      "definition": "A vendor-independent IEC 61131-3 development environment, used as the base for many manufacturers including Beckhoff, WAGO and Schneider."
     },
     "related": [
-      "epl",
-      "atex",
-      "gas-groups"
+      "structured-text",
+      "iec-61131-3",
+      "scl-siemens"
     ]
   },
   {
-    "id": "temperature-class",
-    "abbr": null,
-    "category": "hazardous-areas",
-    "ar": {
-      "term": "صنف الحرارة (T1 إلى T6)",
-      "definition": "أعلى حرارة يمكن أن يصلها سطح الجهاز، ويجب أن تكون أقل من حرارة الاشتعال الذاتي للغاز الموجود في الموقع."
-    },
-    "en": {
-      "term": "Temperature class (T1 to T6)",
-      "definition": "The highest temperature a device’s surface can reach; it must stay below the auto-ignition temperature of the gas on site."
-    },
-    "related": [
-      "gas-groups",
-      "iecex"
-    ]
-  },
-  {
-    "id": "gas-groups",
-    "abbr": null,
-    "category": "hazardous-areas",
-    "ar": {
-      "term": "مجموعات الغاز (IIA و IIB و IIC)",
-      "definition": "تصنيف الغازات حسب سهولة اشتعالها وانتقال اللهب: IIA الأقل خطورة مثل البروبان، IIB مثل الإيثيلين، و IIC الأشد مثل الهيدروجين والأسيتيلين."
-    },
-    "en": {
-      "term": "Gas groups (IIA, IIB, IIC)",
-      "definition": "Gases classified by how easily they ignite and pass a flame: IIA least severe (propane), IIB (ethylene), IIC most severe (hydrogen, acetylene)."
-    },
-    "related": [
-      "temperature-class",
-      "flameproof-ex-d"
-    ]
-  },
-  {
-    "id": "flameproof-ex-d",
-    "abbr": "Ex d",
-    "category": "hazardous-areas",
-    "ar": {
-      "term": "الحماية المقاومة للهب Ex d",
-      "definition": "طريقة حماية يُسمح فيها بحدوث الانفجار داخل غلاف الجهاز، لكن الغلاف يتحمله ويبرّد اللهب الخارج عبر فجواته فلا يشعل الجو المحيط."
-    },
-    "en": {
-      "term": "Flameproof protection (Ex d)",
-      "definition": "A protection concept that lets an explosion happen inside the enclosure, which withstands it and cools the escaping flame through its gaps so the surrounding atmosphere does not ignite."
-    },
-    "related": [
-      "gas-groups",
-      "intrinsic-safety-ex-i",
-      "epl"
-    ]
-  },
-  {
-    "id": "intrinsic-safety-ex-i",
-    "abbr": "Ex i",
-    "category": "hazardous-areas",
-    "ar": {
-      "term": "الأمان الذاتي Ex i",
-      "definition": "طريقة حماية تحدّ من الطاقة الكهربائية في الدائرة بحيث لا تكفي لإحداث شرارة أو حرارة تشعل الجو، حتى عند حدوث عطل."
-    },
-    "en": {
-      "term": "Intrinsic safety (Ex i)",
-      "definition": "A protection concept that limits the electrical energy in a circuit so it cannot produce an igniting spark or heat, even under fault conditions."
-    },
-    "related": [
-      "4-20ma",
-      "epl",
-      "flameproof-ex-d"
-    ]
-  },
-  {
-    "id": "modbus",
-    "abbr": "Modbus",
+    "id": "rs-485",
+    "abbr": "RS-485",
     "category": "networks-and-monitoring",
     "ar": {
-      "term": "بروتوكول Modbus",
-      "definition": "بروتوكول اتصال صناعي بسيط ومفتوح منذ 1979: جهاز رئيسي يطلب، وأجهزة تابعة تجيب من سجلات مرقّمة. يعمل على RS485 (RTU) أو Ethernet (TCP)."
+      "term": "RS-485",
+      "definition": "معيار كهربائي لنقل البيانات بإشارة تفاضلية على زوج أسلاك مجدول، يربط حتى 32 حملاً قياسياً على خط واحد لمسافة تصل إلى نحو 1200 متر."
     },
     "en": {
-      "term": "Modbus protocol",
-      "definition": "A simple, open industrial protocol dating from 1979: a client asks, servers answer from numbered registers. It runs over RS485 (RTU) or Ethernet (TCP)."
+      "term": "RS-485",
+      "definition": "An electrical standard for differential signalling over a twisted pair, connecting up to 32 standard unit loads on one line over roughly 1200 m."
     },
     "related": [
-      "mqtt",
-      "scada",
+      "termination-resistor",
+      "modbus",
+      "modbus-rtu-vs-tcp"
+    ]
+  },
+  {
+    "id": "termination-resistor",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "مقاومة الإنهاء (Termination resistor)",
+      "definition": "مقاومة بقيمة ممانعة الكابل، عادة 120 أوم، توضع في طرفي خط RS-485 حتى لا تنعكس الإشارة وتشوّه البيانات."
+    },
+    "en": {
+      "term": "Termination resistor",
+      "definition": "A resistor matching the cable impedance, usually 120 Ω, fitted at both ends of an RS-485 line so the signal does not reflect and corrupt the data."
+    },
+    "related": [
+      "rs-485",
+      "modbus"
+    ]
+  },
+  {
+    "id": "modbus-rtu-vs-tcp",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "Modbus RTU مقابل Modbus TCP",
+      "definition": "نسختان من البروتوكول نفسه: RTU إطارات ثنائية على خط تسلسلي مثل RS-485 مع فحص CRC-16، و TCP الرسائل نفسها داخل شبكة Ethernet على المنفذ 502."
+    },
+    "en": {
+      "term": "Modbus RTU vs Modbus TCP",
+      "definition": "Two forms of the same protocol: RTU sends binary frames on a serial line such as RS-485 with a CRC-16 check; TCP carries the same messages over Ethernet on port 502."
+    },
+    "related": [
+      "modbus",
+      "rs-485",
+      "edge-gateway"
+    ]
+  },
+  {
+    "id": "profibus",
+    "abbr": "PROFIBUS",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "PROFIBUS DP و PA",
+      "definition": "شبكة حقلية (Fieldbus) وفق IEC 61158 بنسختين: DP لتبادل الإشارات السريع مع الأجهزة الموزعة على RS-485، و PA لأجهزة القياس في الصناعات العملياتية وتُغذّى من الكابل نفسه."
+    },
+    "en": {
+      "term": "PROFIBUS DP and PA",
+      "definition": "A fieldbus to IEC 61158 in two forms: DP for fast cyclic I/O with distributed devices over RS-485, and PA for process instruments, powered over the bus cable itself."
+    },
+    "related": [
+      "profinet",
+      "rs-485",
       "hart"
     ]
   },
   {
-    "id": "mqtt",
-    "abbr": "MQTT",
+    "id": "profinet",
+    "abbr": "PROFINET",
     "category": "networks-and-monitoring",
     "ar": {
-      "term": "بروتوكول MQTT",
-      "definition": "بروتوكول مراسلة خفيف يعتمد على النشر والاشتراك عبر وسيط (Broker)، مثالي لنقل بيانات الحساسات من مواقع بعيدة إلى الخادم."
+      "term": "PROFINET",
+      "definition": "شبكة Ethernet صناعية من منظمة PI (التي تطور PROFIBUS أيضاً)، يتبادل فيها متحكم IO-Controller البيانات دورياً مع أجهزة IO-Device في الزمن الحقيقي."
     },
     "en": {
-      "term": "MQTT protocol",
-      "definition": "A lightweight publish/subscribe messaging protocol through a broker, ideal for carrying sensor data from remote sites to a server."
+      "term": "PROFINET",
+      "definition": "An industrial Ethernet network from PI (the organisation behind PROFIBUS), in which an IO-Controller exchanges cyclic real-time data with IO-Devices."
     },
     "related": [
-      "modbus",
-      "edge-computing"
+      "profibus",
+      "ethernet-ip",
+      "opc-ua"
     ]
   },
   {
-    "id": "scada",
-    "abbr": "SCADA",
+    "id": "opc-ua",
+    "abbr": "OPC UA",
     "category": "networks-and-monitoring",
     "ar": {
-      "term": "نظام SCADA",
-      "definition": "نظام التحكم الإشرافي وجمع البيانات: يجمع القراءات من المتحكمات والحساسات الموزعة، ويعرضها للمشغّل، ويدير الإنذارات والأوامر والسجل التاريخي."
+      "term": "OPC UA",
+      "definition": "معيار IEC 62541 لتبادل البيانات الصناعية بين الأجهزة والبرامج من شركات مختلفة، مستقل عن نظام التشغيل، وفيه الأمان والتشفير مدمجان."
     },
     "en": {
-      "term": "SCADA",
-      "definition": "Supervisory control and data acquisition: collects readings from distributed controllers and sensors, presents them to operators, and manages alarms, commands and history."
+      "term": "OPC UA",
+      "definition": "The IEC 62541 standard for exchanging industrial data between devices and software from different vendors, platform independent, with security built in."
     },
     "related": [
-      "plc",
-      "modbus",
-      "edge-computing"
+      "opc-server",
+      "mqtt",
+      "scada"
     ]
   },
   {
-    "id": "edge-computing",
+    "id": "ethernet-ip",
+    "abbr": "EtherNet/IP",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "EtherNet/IP",
+      "definition": "شبكة Ethernet صناعية تنقل بروتوكول CIP، تديرها منظمة ODVA وتستخدمها متحكمات Rockwell (Allen-Bradley) بشكل أساسي. IP هنا تعني Industrial Protocol."
+    },
+    "en": {
+      "term": "EtherNet/IP",
+      "definition": "An industrial Ethernet network carrying the CIP protocol, managed by ODVA and used mainly by Rockwell (Allen-Bradley) controllers. IP stands for Industrial Protocol."
+    },
+    "related": [
+      "profinet",
+      "modbus-rtu-vs-tcp"
+    ]
+  },
+  {
+    "id": "wireguard",
+    "abbr": "WireGuard",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "WireGuard VPN",
+      "definition": "بروتوكول VPN حديث وخفيف يعمل على UDP ويعتمد على مفاتيح عامة، يُستخدم لربط المواقع البعيدة بالخادم أو للصيانة عن بعد بنفق مشفّر."
+    },
+    "en": {
+      "term": "WireGuard VPN",
+      "definition": "A modern, lightweight VPN protocol over UDP based on public keys, used to link remote sites to a server or for remote maintenance through an encrypted tunnel."
+    },
+    "related": [
+      "edge-gateway",
+      "telemetry"
+    ]
+  },
+  {
+    "id": "lorawan",
+    "abbr": "LoRaWAN",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "LoRaWAN",
+      "definition": "شبكة لاسلكية بعيدة المدى وقليلة الاستهلاك (LPWAN) ترسل رسائل صغيرة من حساسات تعمل بالبطارية لسنوات، لمسافات تصل إلى كيلومترات."
+    },
+    "en": {
+      "term": "LoRaWAN",
+      "definition": "A long-range, low-power wireless network (LPWAN) that sends small messages from battery sensors lasting years, over distances of kilometres."
+    },
+    "related": [
+      "telemetry",
+      "edge-gateway",
+      "mqtt"
+    ]
+  },
+  {
+    "id": "rtu",
+    "abbr": "RTU",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "الوحدة الطرفية البعيدة RTU",
+      "definition": "جهاز في موقع بعيد يقرأ المداخل وينفذ الأوامر ويرسل البيانات إلى SCADA، مصمم للعمل بلا مشغل وبتغذية واتصال محدودين."
+    },
+    "en": {
+      "term": "Remote terminal unit (RTU)",
+      "definition": "A device at a remote site that reads inputs, carries out commands and reports to SCADA, built to run unattended on limited power and communications."
+    },
+    "related": [
+      "scada",
+      "telemetry",
+      "store-and-forward"
+    ]
+  },
+  {
+    "id": "historian",
     "abbr": null,
     "category": "networks-and-monitoring",
     "ar": {
-      "term": "الحوسبة الطرفية (Edge computing)",
-      "definition": "معالجة البيانات قرب مصدرها داخل الموقع بدل إرسال كل شيء إلى الخادم: فلترة، حسابات، وقرارات محلية."
+      "term": "المؤرّخ (Historian)",
+      "definition": "قاعدة بيانات تحفظ قيم العملية مع وقتها لسنوات، لعرض المنحنيات والتقارير وتحليل ما حدث قبل العطل."
     },
     "en": {
-      "term": "Edge computing",
-      "definition": "Processing data close to where it is produced, on site, instead of sending everything to the server: filtering, calculations and local decisions."
+      "term": "Historian",
+      "definition": "A database that keeps process values with their time stamps for years, for trends, reports and working out what happened before a failure."
+    },
+    "related": [
+      "time-series-database",
+      "scada",
+      "oee"
+    ]
+  },
+  {
+    "id": "high-performance-hmi",
+    "abbr": "ISA-101",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "واجهة HMI عالية الأداء (ISA-101)",
+      "definition": "أسلوب تصميم لشاشات التشغيل وفق ISA-101: خلفيات رمادية هادئة، واللون يُستخدم فقط لما هو غير طبيعي، حتى يرى المشغل المشكلة في ثوانٍ."
+    },
+    "en": {
+      "term": "High-performance HMI (ISA-101)",
+      "definition": "An approach to operator screens following ISA-101: calm grey backgrounds and colour used only for what is abnormal, so the operator sees a problem within seconds."
+    },
+    "related": [
+      "alarm-flood",
+      "scada",
+      "isa-18-2"
+    ]
+  },
+  {
+    "id": "alarm-flood",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "فيضان الإنذارات (Alarm flood)",
+      "definition": "حالة تنهال فيها الإنذارات أسرع مما يستطيع المشغل الاستجابة له. ISA-18.2 تعدّها فيضاناً عند أكثر من 10 إنذارات خلال 10 دقائق لكل مشغل."
+    },
+    "en": {
+      "term": "Alarm flood",
+      "definition": "Alarms arriving faster than the operator can respond. ISA-18.2 counts it as a flood above 10 alarms in 10 minutes per operator."
+    },
+    "related": [
+      "isa-18-2",
+      "alarm-rationalization",
+      "alarm-deadband"
+    ]
+  },
+  {
+    "id": "alarm-rationalization",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "ترشيد الإنذارات (Alarm rationalization)",
+      "definition": "مراجعة كل إنذار في النظام للتأكد أن له سبباً وعاقبة وإجراءً واضحاً للمشغل ووقتاً للاستجابة، ثم تحديد أولويته أو حذفه. خطوة أساسية في دورة حياة ISA-18.2."
+    },
+    "en": {
+      "term": "Alarm rationalization",
+      "definition": "Reviewing every alarm to confirm it has a cause, a consequence, a clear operator action and a response time, then setting its priority or removing it. A core step of the ISA-18.2 lifecycle."
+    },
+    "related": [
+      "isa-18-2",
+      "alarm-flood",
+      "high-performance-hmi"
+    ]
+  },
+  {
+    "id": "oee",
+    "abbr": "OEE",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "الفعالية الكلية للمعدات OEE",
+      "definition": "مقياس لإنتاجية الماكينة أو الخط: الإتاحة × الأداء × الجودة. يبين كم من الوقت المخطط تحول فعلاً إلى منتج جيد بالسرعة المطلوبة."
+    },
+    "en": {
+      "term": "Overall equipment effectiveness (OEE)",
+      "definition": "A productivity measure for a machine or line: Availability × Performance × Quality. It shows how much planned time actually became good product at the intended speed."
+    },
+    "related": [
+      "historian",
+      "telemetry"
+    ]
+  },
+  {
+    "id": "opc-server",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "خادم OPC (OPC Classic)",
+      "definition": "برنامج يقرأ بيانات المتحكمات بلغة كل شركة ويعرضها بشكل موحد لبرامج SCADA والمؤرّخ. النسخة الكلاسيكية OPC DA تعتمد على Windows و DCOM."
+    },
+    "en": {
+      "term": "OPC server (OPC Classic)",
+      "definition": "Software that reads controllers in each vendor's own protocol and presents the data uniformly to SCADA and historians. Classic OPC DA depends on Windows and DCOM."
+    },
+    "related": [
+      "opc-ua",
+      "scada"
+    ]
+  },
+  {
+    "id": "tag-naming-isa-5-1",
+    "abbr": "ISA-5.1",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "تسمية الوسوم وفق ISA-5.1",
+      "definition": "طريقة ترقيم الأجهزة في مخططات P&ID: الحرف الأول هو المتغير المقاس، والحروف التالية وظيفة الجهاز، ثم رقم الحلقة. مثل LIC-101: مستوى، مؤشر، متحكم، الحلقة 101."
+    },
+    "en": {
+      "term": "Tag naming to ISA-5.1",
+      "definition": "How instruments are numbered on P&IDs: the first letter is the measured variable, the next letters the function, then the loop number. LIC-101: level, indicating, controller, loop 101."
+    },
+    "related": [
+      "scada",
+      "plc",
+      "high-performance-hmi"
+    ]
+  },
+  {
+    "id": "mqtt-sparkplug-b",
+    "abbr": "Sparkplug B",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "MQTT Sparkplug B",
+      "definition": "مواصفة من Eclipse فوق MQTT تحدد شكل المواضيع والرسائل للأجهزة الصناعية، وتجعل الخادم يعرف دائماً هل الجهاز متصل وما آخر قيمه."
+    },
+    "en": {
+      "term": "MQTT Sparkplug B",
+      "definition": "An Eclipse specification on top of MQTT that fixes topic names and payloads for industrial devices, so the host always knows whether a device is online and what its last values were."
     },
     "related": [
       "mqtt",
-      "scada",
-      "modbus"
+      "edge-gateway",
+      "store-and-forward"
+    ]
+  },
+  {
+    "id": "store-and-forward",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "التخزين ثم الإرسال (Store-and-forward)",
+      "definition": "عندما ينقطع الاتصال يحفظ الجهاز الطرفي القراءات محلياً بطوابعها الزمنية، ثم يرسلها بالترتيب حين يعود الاتصال، فلا تضيع أي بيانات."
+    },
+    "en": {
+      "term": "Store-and-forward",
+      "definition": "While the link is down, the edge device keeps readings locally with their time stamps and sends them in order once it returns, so no data is lost."
+    },
+    "related": [
+      "edge-gateway",
+      "rtu",
+      "telemetry"
+    ]
+  },
+  {
+    "id": "time-series-database",
+    "abbr": "TSDB",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "قاعدة بيانات السلاسل الزمنية",
+      "definition": "قاعدة بيانات مصممة لقراءات تأتي مرتبة بالوقت: تكتب ملايين النقاط بسرعة، وتجمعها وتلخصها حسب الفترات، وتحذف القديم آلياً."
+    },
+    "en": {
+      "term": "Time-series database",
+      "definition": "A database built for readings that arrive in time order: it writes millions of points quickly, aggregates them by interval and expires old data automatically."
+    },
+    "related": [
+      "historian",
+      "telemetry"
+    ]
+  },
+  {
+    "id": "ota-updates",
+    "abbr": "OTA",
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "التحديث عن بعد OTA",
+      "definition": "تحديث برنامج الجهاز عبر الشبكة (Over-the-air) دون الوصول إليه يدوياً، مع حماية من التحديث التالف والعودة التلقائية للنسخة السابقة."
+    },
+    "en": {
+      "term": "Over-the-air updates (OTA)",
+      "definition": "Updating a device's firmware over the network without touching it, protected against a bad update with automatic return to the previous version."
+    },
+    "related": [
+      "edge-gateway",
+      "watchdog-timer"
+    ]
+  },
+  {
+    "id": "digital-twin",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "التوأم الرقمي (Digital twin)",
+      "definition": "نموذج رقمي لجهاز أو خط أو منشأة يتحدّث بالبيانات الحية من الموقع، يُستخدم لمراقبة الحالة وتجربة التغييرات قبل تنفيذها."
+    },
+    "en": {
+      "term": "Digital twin",
+      "definition": "A digital model of a device, line or plant kept current with live site data, used to watch its condition and to try changes before making them."
+    },
+    "related": [
+      "predictive-maintenance",
+      "telemetry"
+    ]
+  },
+  {
+    "id": "edge-gateway",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "البوابة الطرفية (Edge gateway)",
+      "definition": "جهاز في الموقع يقرأ المعدات بلغاتها الصناعية مثل Modbus على RS-485، ويرسل البيانات إلى الخادم أو السحابة بلغات تقنية المعلومات مثل MQTT و HTTPS."
+    },
+    "en": {
+      "term": "Edge gateway",
+      "definition": "An on-site device that reads equipment in its industrial protocols, such as Modbus over RS-485, and sends the data to a server or the cloud in IT protocols such as MQTT and HTTPS."
+    },
+    "related": [
+      "edge-computing",
+      "modbus-rtu-vs-tcp",
+      "mqtt-sparkplug-b"
+    ]
+  },
+  {
+    "id": "predictive-maintenance",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "الصيانة التنبؤية",
+      "definition": "صيانة تعتمد على حالة المعدة الفعلية من القراءات (اهتزاز، حرارة، تيار) للتنبؤ بالعطل قبل وقوعه، بدل الصيانة الدورية بمواعيد ثابتة."
+    },
+    "en": {
+      "term": "Predictive maintenance",
+      "definition": "Maintenance driven by the equipment's actual condition from readings (vibration, temperature, current) to predict a failure before it happens, instead of fixed-interval servicing."
+    },
+    "related": [
+      "digital-twin",
+      "telemetry",
+      "historian"
+    ]
+  },
+  {
+    "id": "telemetry",
+    "abbr": null,
+    "category": "networks-and-monitoring",
+    "ar": {
+      "term": "القياس عن بعد (Telemetry)",
+      "definition": "قياس القيم في مواقع بعيدة وإرسالها آلياً إلى مركز المراقبة، عبر الراديو أو الشبكة الخلوية أو الأقمار الصناعية أو الإنترنت."
+    },
+    "en": {
+      "term": "Telemetry",
+      "definition": "Measuring values at remote sites and sending them automatically to a monitoring centre, by radio, cellular, satellite or internet links."
+    },
+    "related": [
+      "rtu",
+      "edge-gateway",
+      "store-and-forward"
+    ]
+  },
+  {
+    "id": "increased-safety-ex-e",
+    "abbr": "Ex e",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "الأمان المعزز Ex e",
+      "definition": "نوع حماية وفق IEC 60079-7: الجهاز مصمم بحيث لا تنتج عنه شرارة أو قوس أو حرارة زائدة في التشغيل العادي، بإجراءات إضافية في العزل والمسافات والأطراف."
+    },
+    "en": {
+      "term": "Increased safety (Ex e)",
+      "definition": "A protection type to IEC 60079-7: the equipment is built so that no spark, arc or excessive temperature occurs in normal operation, with extra measures on insulation, clearances and terminals."
+    },
+    "related": [
+      "flameproof-ex-d",
+      "ex-cable-gland",
+      "epl"
+    ]
+  },
+  {
+    "id": "pressurized-ex-p",
+    "abbr": "Ex p",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "الضغط الموجب Ex p",
+      "definition": "نوع حماية وفق IEC 60079-2: يُملأ الغلاف بهواء نظيف أو غاز خامل بضغط أعلى من الخارج، فلا يدخل الغاز القابل للاشتعال إلى المعدات داخله."
+    },
+    "en": {
+      "term": "Pressurization (Ex p)",
+      "definition": "A protection type to IEC 60079-2: the enclosure is filled with clean air or inert gas above the outside pressure, so flammable gas cannot reach the equipment inside."
+    },
+    "related": [
+      "increased-safety-ex-e",
+      "hazardous-area-zones"
+    ]
+  },
+  {
+    "id": "encapsulation-ex-m",
+    "abbr": "Ex m",
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "التغليف بالمادة Ex m",
+      "definition": "نوع حماية وفق IEC 60079-18: تُصبّ الأجزاء التي قد تشعل الغاز داخل مادة عازلة (Compound) فلا يصل إليها الجو القابل للانفجار."
+    },
+    "en": {
+      "term": "Encapsulation (Ex m)",
+      "definition": "A protection type to IEC 60079-18: parts that could ignite gas are potted in compound so the explosive atmosphere cannot reach them."
+    },
+    "related": [
+      "increased-safety-ex-e",
+      "epl"
+    ]
+  },
+  {
+    "id": "is-barrier",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "حاجز السلامة الذاتية (IS barrier)",
+      "definition": "جهاز يركب في المنطقة الآمنة بين المتحكم والجهاز الحقلي، يحد الجهد والتيار والطاقة الداخلة إلى المنطقة الخطرة إلى مستوى لا يشعل الغاز. يُسمى جهازاً مرتبطاً (Associated apparatus)."
+    },
+    "en": {
+      "term": "Intrinsic safety barrier",
+      "definition": "A device in the safe area between the controller and the field device that limits the voltage, current and energy entering the hazardous area to a level that cannot ignite gas. It is \"associated apparatus\"."
+    },
+    "related": [
+      "intrinsic-safety-ex-i",
+      "epl",
+      "4-20ma"
+    ]
+  },
+  {
+    "id": "ex-cable-gland",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "جلاند الكابل للمناطق الخطرة (Ex d و Ex e)",
+      "definition": "مدخل الكابل إلى غلاف Ex، يجب أن يحمل شهادة Ex خاصة به ويطابق نوع حماية الغلاف وقياس السن ونوع الكابل وقطره، وإلا يفقد الغلاف تصنيفه."
+    },
+    "en": {
+      "term": "Ex cable gland (Ex d and Ex e)",
+      "definition": "The cable entry into an Ex enclosure; it must carry its own Ex certificate and match the enclosure's protection type, thread, cable type and diameter, or the enclosure loses its rating."
+    },
+    "related": [
+      "flameproof-ex-d",
+      "increased-safety-ex-e",
+      "ip-vs-nema"
+    ]
+  },
+  {
+    "id": "ip-vs-nema",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "درجة الحماية IP مقابل NEMA",
+      "definition": "IP وفق IEC 60529 رقمان: الأول للحماية من الأجسام الصلبة والغبار (0 إلى 6) والثاني من الماء (0 إلى 9). NEMA تصنيف أمريكي (NEMA 250) بأنواع مثل 4 و 4X يشمل أموراً إضافية كالتآكل."
+    },
+    "en": {
+      "term": "IP vs NEMA rating",
+      "definition": "IP to IEC 60529 is two digits: the first for solids and dust (0 to 6), the second for water (0 to 9). NEMA is the US rating (NEMA 250) with types such as 4 and 4X that also cover things like corrosion."
+    },
+    "related": [
+      "ex-cable-gland",
+      "increased-safety-ex-e"
+    ]
+  },
+  {
+    "id": "atex-vs-iecex",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "ATEX مقابل IECEx",
+      "definition": "ATEX قانون أوروبي إلزامي لبيع المعدات في الاتحاد الأوروبي، و IECEx نظام شهادات دولي طوعي. المتطلبات الفنية متقاربة جداً لأن الاثنين يعتمدان على سلسلة IEC 60079."
+    },
+    "en": {
+      "term": "ATEX vs IECEx",
+      "definition": "ATEX is mandatory European law for selling equipment in the EU; IECEx is a voluntary international certification scheme. The technical requirements are very close, as both rest on the IEC 60079 series."
+    },
+    "related": [
+      "atex",
+      "iecex",
+      "x-u-suffix"
+    ]
+  },
+  {
+    "id": "x-u-suffix",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "اللاحقتان X و U في شهادة Ex",
+      "definition": "X بعد رقم الشهادة تعني أن للجهاز شروط استخدام خاصة مكتوبة في الشهادة يجب تطبيقها. و U تعني أن الشهادة لمكوّن (Component) لا لجهاز كامل، فلا يُركب وحده."
+    },
+    "en": {
+      "term": "X and U suffixes on Ex certificates",
+      "definition": "An X after the certificate number means specific conditions of use, written in the certificate, that must be followed. A U means the certificate covers a component, not complete equipment, so it is never installed on its own."
+    },
+    "related": [
+      "atex-vs-iecex",
+      "iecex",
+      "ex-cable-gland"
+    ]
+  },
+  {
+    "id": "dp-level-measurement",
+    "abbr": "DP",
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "قياس المستوى بفرق الضغط",
+      "definition": "قياس مستوى السائل من وزن عموده: مرسل فرق ضغط يقارن ضغط أسفل الخزان بضغط أعلاه، ويحوّل الفرق إلى مستوى."
+    },
+    "en": {
+      "term": "DP level measurement",
+      "definition": "Finding the liquid level from the weight of its column: a differential pressure transmitter compares the bottom of the tank with the top and turns the difference into level."
+    },
+    "related": [
+      "wet-leg-dry-leg",
+      "zero-suppression-elevation",
+      "4-20ma"
+    ]
+  },
+  {
+    "id": "wet-leg-dry-leg",
+    "abbr": null,
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "الساق المملوءة والساق الجافة",
+      "definition": "الأنبوب الذي يصل أعلى الخزان المغلق بجهة LP للمرسل: جاف إذا كان الغاز لا يتكثف، ومملوء بسائل معروف إذا كان يتكثف."
+    },
+    "en": {
+      "term": "Wet leg and dry leg",
+      "definition": "The line from the top of a closed tank to the LP side of the transmitter: dry when the gas does not condense, filled with a known liquid when it does."
+    },
+    "related": [
+      "dp-level-measurement",
+      "zero-suppression-elevation"
+    ]
+  },
+  {
+    "id": "zero-suppression-elevation",
+    "abbr": null,
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "Zero suppression و Zero elevation",
+      "definition": "إزاحة نقطة الصفر في مرسل المستوى: Suppression عندما يكون فرق الضغط عند 0 % أكبر من صفر، و Elevation عندما يكون أقل من صفر."
+    },
+    "en": {
+      "term": "Zero suppression and zero elevation",
+      "definition": "Shifting the zero of a level transmitter: suppression when the DP at 0 % is above zero, elevation when it is below zero."
+    },
+    "related": [
+      "dp-level-measurement",
+      "wet-leg-dry-leg",
+      "analog-scaling"
+    ]
+  },
+  {
+    "id": "entity-parameters",
+    "abbr": null,
+    "category": "hazardous-areas",
+    "ar": {
+      "term": "قيم الكيان (Entity parameters)",
+      "definition": "الأرقام التي تُقارن بين الحاجز والجهاز في حلقة Ex i: ما يعطيه الحاجز Uo و Io و Po و Co و Lo، وما يتحمله الجهاز Ui و Ii و Pi و Ci و Li."
+    },
+    "en": {
+      "term": "Entity parameters",
+      "definition": "The numbers compared between barrier and device in an Ex i loop: what the barrier gives (Uo, Io, Po, Co, Lo) and what the device takes (Ui, Ii, Pi, Ci, Li)."
+    },
+    "related": [
+      "intrinsic-safety-ex-i",
+      "is-barrier",
+      "gas-groups"
+    ]
+  },
+  {
+    "id": "cv-kv",
+    "abbr": "Cv / Kv",
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "معامل تدفق الصمام Cv و Kv",
+      "definition": "رقم يصف سعة صمام التحكم. Kv هو تدفق الماء بـ m³/h مع هبوط ضغط 1 bar، و Cv بالغالون الأمريكي في الدقيقة مع هبوط 1 psi."
+    },
+    "en": {
+      "term": "Valve flow coefficient, Cv and Kv",
+      "definition": "A number for the capacity of a control valve. Kv is the water flow in m³/h at a 1 bar drop, and Cv the flow in US gallons per minute at a 1 psi drop."
+    },
+    "related": [
+      "cavitation-flashing",
+      "pid-controller"
+    ]
+  },
+  {
+    "id": "cavitation-flashing",
+    "abbr": null,
+    "category": "signals-and-alarms",
+    "ar": {
+      "term": "التكهف والتبخر اللحظي في الصمامات",
+      "definition": "ظاهرتان تحدثان عندما ينزل ضغط السائل داخل الصمام تحت ضغط بخاره: فقاعات تنفجر (تكهف) أو بخار يبقى بعد الصمام (Flashing)."
+    },
+    "en": {
+      "term": "Cavitation and flashing in valves",
+      "definition": "Two things that happen when liquid pressure inside a valve falls below the vapour pressure: bubbles that collapse (cavitation), or vapour that stays downstream (flashing)."
+    },
+    "related": [
+      "cv-kv"
     ]
   }
 ]
